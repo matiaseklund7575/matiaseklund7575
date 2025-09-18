@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm Matias. I'm an IT student at LAB University of Applied Sciences and use this profile to submit my work.
 <!--
 **matiaseklund7575/matiaseklund7575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
